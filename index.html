@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bilgi Merkezlerini Ontolojik ve Epistemik Açıdan Yeniden Düşünmek</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/theme/black.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/plugin/highlight/monokai.min.css">
+    <style>
+        :root {
+            --primary: #9C27B0;
+            --secondary: #FF9800;
+            --accent: #4CAF50;
+            --blue: #2196F3;
+        }
+        
+        .reveal {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .reveal h1, .reveal h2, .reveal h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        
+        .reveal h1 {
+            font-size: 2.8rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .reveal h2 {
+            font-size: 2.2rem;
+            border-bottom: 2px solid var(--secondary);
+            padding-bottom: 0.5rem;
+        }
+        
+        .reveal p {
+            font-size: 1.5rem;
+            line-height: 1.6;
+        }
+        
+        .reveal section img {
+            border: none;
+            box-shadow: none;
+            background: transparent;
+        }
+        
+        .reveal table {
+            font-size: 1.2rem;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+        }
+        
+        .reveal table th {
+            background-color: var(--primary);
+            color: white;
+            padding: 0.8rem;
+            text-align: left;
+        }
+        
+        .reveal table td {
+            padding: 0.8rem;
+            border-bottom: 1px solid #ddd;
+            vertical-align: top;
+        }
+        
+        .reveal table tr:nth-child(even) {
+            background-color: rgba(255,255,255,0.05);
+        }
+        
+        .reveal ul {
+            font-size: 1.4rem;
+            text-align: left;
+            margin-left: 2rem;
+        }
+        
+        .reveal li {
+            margin-bottom: 1rem;
+        }
+        
+        .layer-ontological {
+            border-left: 5px solid var(--primary);
+        }
+        
+        .layer-epistemological {
+            border-left: 5px solid var(--secondary);
+        }
+        
+        .layer-axiological {
+            border-left: 5px solid var(--accent);
+        }
+        
+        .layer-techno-ethical {
+            border-left: 5px solid var(--blue);
+        }
+        
+        .timeline-period {
+            color: var(--secondary);
+            font-weight: bold;
+        }
+        
+        .concept-highlight {
+            color: var(--accent);
+            font-weight: bold;
+        }
+        
+        .slide-footer {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            font-size: 1rem;
+            color: rgba(255,255,255,0.5);
+        }
+        
+        .full-width-table {
+            width: 100%;
+            font-size: 1rem;
+        }
+        
+        .compact-table th, .compact-table td {
+            padding: 0.5rem;
+        }
+        
+        .text-left {
+            text-align: left;
+        }
+        
+        .fragment.highlight-blue.visible {
+            color: var(--blue);
+        }
+        
+        .fragment.highlight-green.visible {
+            color: var(--accent);
+        }
+        
+        .fragment.highlight-orange.visible {
+            color: var(--secondary);
+        }
+        
+        .quote {
+            font-style: italic;
+            font-size: 1.3rem;
+            border-left: 4px solid var(--secondary);
+            padding-left: 1.5rem;
+            margin: 1.5rem 0;
+        }
+        
+        .slide-number {
+            font-size: 1rem;
+        }
+  
+        .academic-table th, .academic-table td {
+  background-color: rgba(255,255,255,0.05); /* soft transparent zemin */
+}
+.academic-table th {
+  font-weight: 600;
+  color: #fff;
+}
+
+    </style>
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+            <!-- Başlık Slaytı -->
+            <section>
+                <h1>Bilgi Merkezlerini Ontolojik ve Epistemik Açıdan Yeniden Düşünmek</h1>
+                <p>Belge-temelli düşünceden hesaplanabilir bilgi sistemlerine yeni ufuklar</p>
+                <div class="fragment fade-in">
+                    <p>Dijital çağda provenans, anlam ve etik sorumluluk katmanları yeniden keşfedilmesi gereken kavramlardır</p>
+                </div>
+                <aside class="notes">
+                    Sunuma hoş geldiniz. Bu sunumda bilgi merkezlerinin epistemik katmanlarını ve bu katmanların AI çağındaki dönüşümünü inceleyeceğiz.
+                </aside>
+            </section>
+            
+           <!-- Giriş Slaytı -->
+<section>
+    <h2>Sunumun Amacı</h2>
+    <p>Bilgi merkezlerinin tarihsel evrimini ve yapay zekâ çağındaki dönüşümünü anlamak</p>
+    <div class="fragment fade-in">
+        <p>Söylemdeki bağlamı anlamak için dört temel epistemik katman incelenmelidir:</p>
+        <ul>
+            <li>Ontolojik Katman</li>
+            <li>Epistemolojik Katman</li>
+            <li>Aksiyolojik Katman</li>
+            <li>Tekno-Etik Katman</li>
+        </ul>
+    </div>
+    <aside class="notes">
+        Bu sunumda bilgi merkezlerinin dört temel epistemik katmanını inceleyeceğiz ve bu katmanların AI çağında nasıl dönüştüğünü göreceğiz.
+    </aside>
+</section>
+            
+            <!-- Epistemik Katmanlar Tablosu -->
+            <section>
+                <section>
+                    <h2>Bilgi Merkezlerinin Epistemik Katmanları</h2>
+                    <p>Dört temel katman ve AI çağındaki yansımaları</p>
+                    <div class="fragment fade-in">
+                        <p>Aşağıda bu kavramları kategori düzeyinde inceleyelim</p>
+                        <p style="font-size: 1.2rem;">↓</p>
+                    </div>
+                    <aside class="notes">
+                        Şimdi bilgi merkezlerinin dört temel epistemik katmanını gösteren tabloyu inceleyeceğiz.
+                    </aside>
+                </section>
+                
+                <section>
+                    <h3>Epistemik Katmanlar - Genel Bakış</h3>
+                    <table class="full-width-table compact-table">
+                        <thead>
+                            <tr>
+                                <th>Katman</th>
+                                <th>Disiplin İçi Köken</th>
+                                <th>Eksen</th>
+                                <th>Odak Kavram(lar)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="layer-ontological">
+                                <td>Ontolojik Katman</td>
+                                <td>Arşivcilik</td>
+                                <td>Belge / Record</td>
+                                <td>Provenans, bütünlük, özgünlük, kimlik, delil değeri</td>
+                            </tr>
+                            <tr class="layer-epistemological">
+                                <td>Epistemolojik Katman</td>
+                                <td>Bilgi Yönetimi</td>
+                                <td>Bilgi / Information</td>
+                                <td>Anlam, erişim, bağlam, sınıflandırma, temsil</td>
+                            </tr>
+                            <tr class="layer-axiological">
+                                <td>Aksiyolojik Katman</td>
+                                <td>Bilgi Etiği</td>
+                                <td>Değer / Ethics</td>
+                                <td>Güvenilirlik, şeffaflık, adalet, bilgi adaleti</td>
+                            </tr>
+                            <tr class="layer-techno-ethical">
+                                <td>Tekno-Etik Katman</td>
+                                <td>AI & Computational Governance</td>
+                                <td>Hesaplanabilirlik / Computation</td>
+                                <td>İzlenebilirlik, hesap verebilirlik, otomasyon, algoritmik öznellik</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <aside class="notes">
+                        Bu tabloda dört temel epistemik katmanı ve her birinin odaklandığı kavramları görüyorsunuz.
+                    </aside>
+                </section>
+                
+                <section>
+                    <h3>Epistemik Katmanlar - İşlev ve Yansımalar</h3>
+                    <table class="full-width-table compact-table">
+                        <thead>
+                            <tr>
+                                <th>Katman</th>
+                                <th>İşlev / Felsefi Soru</th>
+                                <th>Güncel Yansıma (AI Çağı)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="layer-ontological">
+                                <td>Ontolojik Katman</td>
+                                <td>Ne korunuyor? Bilgi nesnesinin varlığı ve kimliği nasıl belirlenir?</td>
+                                <td>Dijital arşivlerde veri nesnesinin kimliği: Digital Provenance, Integrity Mapping</td>
+                            </tr>
+                            <tr class="layer-epistemological">
+                                <td>Epistemolojik Katman</td>
+                                <td>Ne anlama geliyor? Bilginin üretimi ve yorumlanması nasıl gerçekleşir?</td>
+                                <td>Bilgi sistemlerinde anlam üretimi: Metadata Semantics, Contextual AI, Knowledge Graphs</td>
+                            </tr>
+                            <tr class="layer-axiological">
+                                <td>Aksiyolojik Katman</td>
+                                <td>Kimin adına, neye hizmet ediyor? Bilgi, güç ve değer ilişkisi nasıl kurulur?</td>
+                                <td>Yapay zekâda etik kontrol: Algorithmic Fairness, Accountability Frameworks</td>
+                            </tr>
+                            <tr class="layer-techno-ethical">
+                                <td>Tekno-Etik Katman</td>
+                                <td>Bu süreçte algoritma nasıl bir özne haline geliyor?</td>
+                                <td>AI sistemlerinin epistemik rolü: Computational Accountability, AI Auditability, Machine Ethics</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <aside class="notes">
+                        Bu tabloda her katmanın işlevi ve AI çağındaki yansımalarını görüyorsunuz.
+                    </aside>
+                </section>
+            </section>
+            
+            <!-- Kavram Kümeleri -->
+            <section>
+                <section>
+                    <h2>Disiplinlerarası Kavram Kümeleri</h2>
+                    <p>Bilgi merkezlerinin dönüşümünü anlamak için temel kavramlar</p>
+                    <div class="fragment fade-in">
+                        <p>Her kavram başka bir kavram kümesine doğru yolculuktur</p>
+                        <p style="font-size: 1.2rem;">↓</p>
+                    </div>
+                    <aside class="notes">
+                        Şimdi bilgi merkezlerinin dönüşümünü anlamak için temel olan disiplinlerarası kavram kümelerini inceleyeceğiz.
+                    </aside>
+                </section>
+                
+                <section>
+                    <h3>Kavram Kümeleri</h3>
+                    <div class="text-left">
+                        <ul>
+                            <li class="fragment fade-in">
+                                <span class="concept-highlight">Arşivsel Ontoloji:</span> Provenans, bütünlük, delil değeri, kayıt
+                                <div class="fragment fade-in quote">
+                                    AI sistemlerinde dijital provenans, arşivsel ontolojinin hesaplanabilir biçimidir.
+                                </div>
+                            </li>
+                            <li class="fragment fade-in">
+                                <span class="concept-highlight">Bilgi Epistemolojisi:</span> Anlam, bağlam, erişim, temsil
+                                <div class="fragment fade-in quote">
+                                    LLM'lerin anlam üretimi, bilgi epistemolojisini yeniden tanımlar; bağlam artık dinamik hale gelir.
+                                </div>
+                            </li>
+                            <li class="fragment fade-in">
+                                <span class="concept-highlight">Bilgi Aksiyolojisi:</span> Güven, etik, adalet, bilgi hakkı, şeffaflık
+                                <div class="fragment fade-in quote">
+                                    AI etik çerçeveleri, bilginin adalet dağılımını otomatikleştirirken yeni etik ikilemler üretir.
+                                </div>
+                            </li>
+                            <li class="fragment fade-in">
+                                <span class="concept-highlight">Hesaplanabilirlik:</span> İzlenebilirlik, algoritmik öznellik, sorumluluk
+                                <div class="fragment fade-in quote">
+                                    Bilgi merkezlerinde algoritmaların karar kayıtları, epistemik denetim için yeni bir arşiv türü oluşturur.
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <aside class="notes">
+                        Bu kavram kümeleri, bilgi merkezlerinin dönüşümünü anlamak için temel oluşturuyor.
+                    </aside>
+                </section>
+            </section>
+            
+            <!-- Tarihsel Seyir -->
+            <section>
+                <section>
+                    <h2>Belge-Bilgi Dönüşümünün Tarihsel Seyri</h2>
+                    <p>Bilgi merkezlerinin paradigma içi değişimleri</p>
+                    <div class="fragment fade-in">
+                        <p>Paradigma içi değişim ve kaymalarını tarihsel dönemler olarak inceleyiz</p>
+                        <p style="font-size: 1.2rem;">↓</p>
+                    </div>
+                    <aside class="notes">
+                        Belge Yönetimi ve Bilgi Merkezleri zaman içerisinde içsel ile bütünsel değişimler yaşamıştır
+                    </aside>
+                </section>
+                
+                <section>
+                    <h3>Tarihsel Dönemler - Genel Bakış</h3>
+                    <table class="full-width-table compact-table">
+                        <thead>
+                            <tr>
+                                <th>Dönem</th>
+                                <th>Paradigma</th>
+                                <th>Disiplin Kökeni</th>
+                                <th>Temel Odak</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="timeline-period">I. Klasik Dönem (1890–1950)</td>
+                                <td>Belge (Record) Paradigması</td>
+                                <td>Arşivcilik</td>
+                                <td>Belgenin özgünlüğü, bütünlüğü, kökeni (provenans)</td>
+                            </tr>
+                            <tr>
+                                <td class="timeline-period">II. Dokümantasyon Dönemi (1950–1975)</td>
+                                <td>Bilginin Düzenlenmesi</td>
+                                <td>Dokümantasyon</td>
+                                <td>Bilginin sınıflandırılması, erişimi ve düzenlenmesi</td>
+                            </tr>
+                            <tr>
+                                <td class="timeline-period">III. Bilgi Bilimi Dönemi (1975–2000)</td>
+                                <td>Bilgi (Information) Paradigması</td>
+                                <td>Bilgi Bilimi</td>
+                                <td>Bilginin anlamı, kullanımı, erişim davranışı</td>
+                            </tr>
+                            <tr>
+                                <td class="timeline-period">IV. Dijital Dönem (2000–2020)</td>
+                                <td>Bilgi Sistemleri ve Dijital Ekosistem</td>
+                                <td>Bilgi Teknolojileri</td>
+                                <td>Dijital erişim, metadata, kullanıcı etkileşimi</td>
+                            </tr>
+                            <tr>
+                                <td class="timeline-period">V. Hesaplanabilir Bilgi Dönemi (2020–>)</td>
+                                <td>Computational Paradigm</td>
+                                <td>Bilgi Etiği, AI & Veri Yönetimi</td>
+                                <td>Bilginin kökeni, izlenebilirliği ve etik hesap verebilirliği</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <aside class="notes">
+                        Bu tabloda bilgi merkezlerinin tarihsel dönemlerini ve her dönemin temel odak noktasını görüyorsunuz.
+                    </aside>
+                </section>
+                
+                <section>
+                    <h3>Tarihsel Dönemler - Detaylar</h3>
+                    <table class="full-width-table compact-table">
+                        <thead>
+                            <tr>
+                                <th>Dönem</th>
+                                <th>Kavramsal Yapı</th>
+                                <th>Temsil Edici Eserler</th>
+                                <th>Epistemik Dönüşüm</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="timeline-period">I. Klasik Dönem</td>
+                                <td>Record, Evidence, Authenticity</td>
+                                <td>Jenkinson (1937); Schellenberg (1956)</td>
+                                <td>Bilgi, kurumun delilsel hafızasıdır. Gerçeklik belgeyle korunur.</td>
+                            </tr>
+                            <tr>
+                                <td class="timeline-period">II. Dokümantasyon Dönemi</td>
+                                <td>Documentation, Indexing, Abstracting</td>
+                                <td>Otlet (1934); Briet (1951)</td>
+                                <td>Bilgi, belgeyi aşar; kavram ve içerik öne çıkar.</td>
+                            </tr>
+                            <tr>
+                                <td class="timeline-period">III. Bilgi Bilimi Dönemi</td>
+                                <td>Information, User Needs</td>
+                                <td>Choo (1998); Bawden & Robinson (2012)</td>
+                                <td>Bilgi, örgütlü anlam üretim süreci hâline gelir. Kullanıcı merkeze oturur.</td>
+                            </tr>
+                            <tr>
+                                <td class="timeline-period">IV. Dijital Dönem</td>
+                                <td>Metadata, Interoperability</td>
+                                <td>Borgman (2015); Yeo (2018)</td>
+                                <td>Bilgi sistemleşir; erişim, bağlam ve etkileşim öne çıkar.</td>
+                            </tr>
+                            <tr>
+                                <td class="timeline-period">V. Hesaplanabilir Bilgi Dönemi</td>
+                                <td>Computational Provenance, Accountability</td>
+                                <td>Floridi (2019); Gilliland (2014); Birhane (2023)</td>
+                                <td>Bilgi, hesaplanabilir ve denetlenebilir bir sistem çıktısına dönüşür; etik, epistemik merkez haline gelir.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <aside class="notes">
+                        Bu tabloda tarihsel dönemlerin detaylarını ve epistemik dönüşümleri görüyorsunuz.
+                    </aside>
+                </section>
+            </section>
+
+  <!-- Temel Sorunların Akademik Değerlendirmesi (1/2) -->
+<section>
+  <h2>Temel Sorunların Akademik Değerlendirmesi (1/2)</h2>
+  <p style="font-size:1.3rem;">Bilgi Merkezleri, Yapay Zekâ ve Etik Sorumluluk</p>
+  
+  <table class="academic-table">
+    <thead>
+      <tr>
+        <th>Soru</th>
+        <th>Odak Noktası</th>
+        <th>Yönelim / Akademik Değer</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>AI ile birlikte <strong>accountability</strong> ve <strong>provenance</strong> bir zorunluluk mudur?</td>
+        <td>Hesap verebilirliğin teknikten etik zorunluluğa dönüşümü</td>
+        <td><em>Ontolojik – Normatif</em><br>Arendt’in “görünürlük” ilkesiyle hesap verebilirliğin varlık koşulu</td>
+      </tr>
+      <tr>
+        <td>Yapay zekâ kararlarının etik ve hukuki sorumluluğu kimdedir?</td>
+        <td>Fail (actor) ve alan (arena) ayrımı</td>
+        <td><em>Etik – Hukuki</em><br>Bilgi merkezinin “etik fail” değil “etik alan” olarak konumlanması</td>
+      </tr>
+      <tr>
+        <td>Bilgi merkezlerinin sorumluluğu nerede başlar, nerede biter?</td>
+        <td>Sorumluluk sınırlarının kurumsal belirlenimi</td>
+        <td><em>Epistemik – Kurumsal</em><br>“Sözleşme yoluyla etik alan kurma” modeli</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- Temel Sorunların Akademik Değerlendirmesi (2/2) -->
+<section>
+  <h2>Temel Sorunların Akademik Değerlendirmesi (2/2)</h2>
+  <table class="academic-table">
+    <thead>
+      <tr>
+        <th>Soru</th>
+        <th>Odak Noktası</th>
+        <th>Yönelim / Akademik Değer</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Teknoloji sağlayıcıların sorumluluğu nerede başlar, nerede biter?</td>
+        <td>Regülasyonel çerçeve ve etik yükümlülük</td>
+        <td><em>Politik – Yönetişimsel</em><br>EU AI Act, şeffaflık ve audit yükümlülükleri</td>
+      </tr>
+      <tr>
+        <td>Belgelerin semantik sessizliği önlenebilir mi?</td>
+        <td>Metadata’nın anlam taşıma kapasitesi</td>
+        <td><em>Ontolojik – Dil Felsefesi</em><br>“Semantic mitigation” ile sessizliğin azaltılması</td>
+      </tr>
+      <tr>
+        <td>Arendt–Latour–Haraway–Baudrillard hattı etik alan çerçevesi kurabilir mi?</td>
+        <td>Etik görünürlük ve simülakr ilişkisi</td>
+        <td><em>Felsefi – Teorik</em><br>Bilgi merkezinin etik eylemin topolojisi olarak tanımlanması</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+
+<!-- Çalışmanın Temel Arayışları -->
+<section>
+    <h2>Çalışmanın Temel Arayışları</h2>
+    <div class="fragment fade-in">
+        <ul>
+            <li><strong>AI çağında hesap verebilirlik</strong>: Ontolojik bir gereklilik mi, etik bir talep mi?</li>
+            <li><strong>Bilgi merkezleri</strong>: Etik fail mi, etik alan mı?</li>
+            <li><strong>Provenans</strong>: Sadece veri zinciri mi, yoksa anlam zinciri mi?</li>
+            <li><strong>Semantic silence</strong>: Dijital belgelerin sessizliği nasıl duyulur hale getirilebilir?</li>
+            <li><strong>Etik görünürlük</strong>: “Gösteri”yi “hesap verilebilir eylem”e dönüştürmek mümkün mü?</li>
+        </ul>
+    </div>
+    <div class="fragment fade-in quote">
+        <p>Bu çalışma, AI çağında bilgi merkezlerinin etik sorumluluk alanını yeniden tanımlamayı ve 
+        “etikmiş gibi görünen” sistemlerden “etik olarak denetlenebilir” sistemlere geçişi tartışmayı amaçlar.</p>
+    </div>
+    <aside class="notes">
+        Bu bölüm, çalışmanın nihai hedefini vurgular: etik sorumluluğu yeniden tanımlamak.
+    </aside>
+</section>
+
+            
+            <!-- Sonuç -->
+            <section>
+                <h2>Sonuç</h2>
+                <div class="quote">
+                    <p>Bilgi merkezleri artık sadece bilgi depolayan kurumlar değil, bilginin kökenini, anlamını ve etik sorumluluğunu yöneten hesaplanabilir epistemik sistemlerdir.</p>
+                </div>
+                <div class="fragment fade-in">
+                    <p>AI çağında bilgi yönetimi:</p>
+                    <ul>
+                        <li class="fragment fade-in">Provenansın dijital izlenebilirliğini gerektirir</li>
+                        <li class="fragment fade-in">Anlam üretiminde yeni epistemik süreçler oluşturur</li>
+                        <li class="fragment fade-in">Algoritmik şeffaflık ve hesap verebilirlik talep eder</li>
+                        <li class="fragment fade-in">Hesaplanabilir etik çerçeveler geliştirmeyi zorunlu kılar</li>
+                    </ul>
+                </div>
+                <aside class="notes">
+                    Sonuç olarak, bilgi merkezleri artık sadece bilgi depolayan kurumlar değil, bilginin kökenini, anlamını ve etik sorumluluğunu yöneten hesaplanabilir epistemik sistemlerdir.
+                </aside>
+            </section>
+            
+            <!-- Teşekkür -->
+            <section>
+                <h2>Teşekkürler</h2>
+                <p>Bilgi merkezlerinin epistemik katmanları ve AI çağındaki dönüşümü</p>
+                <div class="fragment fade-in">
+                    <p>Sorularınız?</p>
+                </div>
+                <div class="slide-footer">
+                    <p>Bilgi Çağı Araştırmaları</p>
+                </div>
+                <aside class="notes">
+                    Sunumumuz burada sona erdi. Sorularınız varsa şimdi sorabilirsiniz.
+                </aside>
+            </section>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/plugin/notes/notes.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/plugin/highlight/highlight.min.js"></script>
+    <script>
+        Reveal.initialize({
+            hash: true,
+            plugins: [RevealNotes, RevealHighlight],
+            transition: 'convex',
+            slideNumber: true,
+            pdfSeparateFragments: false,
+            showSlideNumber: 'all'
+        });
+    </script>
+</body>
+</html>

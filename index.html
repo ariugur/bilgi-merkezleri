@@ -2,591 +2,831 @@
 <html lang="tr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bilgi Merkezlerini Ontolojik ve Epistemik Açıdan Yeniden Düşünmek</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/theme/black.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/plugin/highlight/monokai.min.css">
-    <style>
-        :root {
-            --primary: #9C27B0;
-            --secondary: #FF9800;
-            --accent: #4CAF50;
-            --blue: #2196F3;
-        }
-        
-        .reveal {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
-        
-        .reveal h1, .reveal h2, .reveal h3 {
-            color: var(--primary);
-            margin-bottom: 1rem;
-        }
-        
-        .reveal h1 {
-            font-size: 2.8rem;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
-        }
-        
-        .reveal h2 {
-            font-size: 2.2rem;
-            border-bottom: 2px solid var(--secondary);
-            padding-bottom: 0.5rem;
-        }
-        
-        .reveal p {
-            font-size: 1.5rem;
-            line-height: 1.6;
-        }
-        
-        .reveal section img {
-            border: none;
-            box-shadow: none;
-            background: transparent;
-        }
-        
-        .reveal table {
-            font-size: 1.2rem;
-            border-collapse: collapse;
-            margin: 1.5rem 0;
-        }
-        
-        .reveal table th {
-            background-color: var(--primary);
-            color: white;
-            padding: 0.8rem;
-            text-align: left;
-        }
-        
-        .reveal table td {
-            padding: 0.8rem;
-            border-bottom: 1px solid #ddd;
-            vertical-align: top;
-        }
-        
-        .reveal table tr:nth-child(even) {
-            background-color: rgba(255,255,255,0.05);
-        }
-        
-        .reveal ul {
-            font-size: 1.4rem;
-            text-align: left;
-            margin-left: 2rem;
-        }
-        
-        .reveal li {
-            margin-bottom: 1rem;
-        }
-        
-        .layer-ontological {
-            border-left: 5px solid var(--primary);
-        }
-        
-        .layer-epistemological {
-            border-left: 5px solid var(--secondary);
-        }
-        
-        .layer-axiological {
-            border-left: 5px solid var(--accent);
-        }
-        
-        .layer-techno-ethical {
-            border-left: 5px solid var(--blue);
-        }
-        
-        .timeline-period {
-            color: var(--secondary);
-            font-weight: bold;
-        }
-        
-        .concept-highlight {
-            color: var(--accent);
-            font-weight: bold;
-        }
-        
-        .slide-footer {
-            position: absolute;
-            bottom: 20px;
-            left: 20px;
-            font-size: 1rem;
-            color: rgba(255,255,255,0.5);
-        }
-        
-        .full-width-table {
-            width: 100%;
-            font-size: 1rem;
-        }
-        
-        .compact-table th, .compact-table td {
-            padding: 0.5rem;
-        }
-        
-        .text-left {
-            text-align: left;
-        }
-        
-        .fragment.highlight-blue.visible {
-            color: var(--blue);
-        }
-        
-        .fragment.highlight-green.visible {
-            color: var(--accent);
-        }
-        
-        .fragment.highlight-orange.visible {
-            color: var(--secondary);
-        }
-        
-        .quote {
-            font-style: italic;
-            font-size: 1.3rem;
-            border-left: 4px solid var(--secondary);
-            padding-left: 1.5rem;
-            margin: 1.5rem 0;
-        }
-        
-        .slide-number {
-            font-size: 1rem;
-        }
-  
-        .academic-table th, .academic-table td {
-  background-color: rgba(255,255,255,0.05); /* soft transparent zemin */
-}
-.academic-table th {
-  font-weight: 600;
-  color: #fff;
-}
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>AI Çağında İrtibat Kütüphaneciliği</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/theme/black.css">
 
+    <style>
+        /* --- EXECUTIVE AI THEME SETUP --- */
+        :root {
+            --bg-dark: #09090b;
+            --bg-gradient: radial-gradient(circle at 15% 50%, rgba(219, 39, 119, 0.15), transparent 25%), 
+                           radial-gradient(circle at 85% 30%, rgba(255, 42, 109, 0.10), transparent 25%);
+            --text-main: #ffffff;
+            --text-muted: #a1a1aa;
+            
+            --accent-primary: #ff2a6d; /* Kaçan Fuşya */
+            --accent-secondary: #d946ef; /* Magenta */
+            --gradient-text: linear-gradient(135deg, #ff2a6d 0%, #e879f9 100%);
+            
+            --glass-bg: rgba(255, 255, 255, 0.03);
+            --glass-border: rgba(255, 255, 255, 0.08);
+            --glass-blur: blur(20px);
+            
+            --font-main: 'Inter', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            background-image: var(--bg-gradient);
+            font-family: var(--font-main);
+            overflow-x: hidden;
+        }
+
+        /* --- TYPOGRAPHY --- */
+        .reveal {
+            font-family: var(--font-main);
+            color: var(--text-main);
+            width: 100%;
+            height: 100%;
+        }
+
+        .reveal .slides {
+            width: 100% !important;
+            height: auto !important;
+            text-align: left;
+        }
+
+        .reveal .slides section {
+            padding: 20px;
+            height: 100%;
+            display: flex !important;
+            flex-direction: column;
+            justify-content: center;
+            min-height: 100%;
+            box-sizing: border-box;
+        }
+
+        .reveal h1, .reveal h2, .reveal h3, .reveal h4 {
+            font-family: var(--font-main);
+            text-transform: none;
+            letter-spacing: -0.02em;
+            font-weight: 800;
+            width: 100%;
+        }
+
+        .reveal h1 {
+            background: var(--gradient-text);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            margin-bottom: 0.5em;
+            text-align: center;
+        }
+
+        .reveal h2 {
+            color: var(--text-main);
+            font-size: clamp(1.8rem, 4vw, 2.8rem);
+            border-left: 4px solid var(--accent-primary);
+            padding-left: 0.5em;
+            text-align: left;
+            margin-bottom: 1em;
+        }
+
+        .reveal p, .reveal ul, .reveal li {
+            font-weight: 300;
+            color: var(--text-muted);
+            line-height: 1.6;
+            font-size: clamp(1rem, 2.5vw, 1.3rem);
+        }
+        
+        .reveal strong {
+            color: var(--text-main);
+            font-weight: 600;
+        }
+
+        /* --- LAYOUT UTILITIES --- */
+        .container-flex {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            height: 100%;
+            align-items: stretch;
+        }
+
+        .col {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        /* --- GLASS CARDS --- */
+        .glass-card {
+            background: var(--glass-bg);
+            backdrop-filter: var(--glass-blur);
+            -webkit-backdrop-filter: var(--glass-blur);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            padding: 1.8rem;
+            text-align: left;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            box-sizing: border-box;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .glass-card h4 {
+            color: var(--text-main);
+            margin-top: 0;
+            font-size: clamp(1.2rem, 3vw, 1.5rem);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .glass-card h4::before {
+            content: '';
+            display: block;
+            width: 4px;
+            height: 1.4rem;
+            background: var(--gradient-text);
+            border-radius: 2px;
+        }
+
+        /* --- DATA TABLES REIMAGINED --- */
+        .tech-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0 8px;
+            font-size: clamp(0.8rem, 2vw, 1rem);
+            margin: 1.5em 0;
+        }
+
+        .tech-table th {
+            text-align: left;
+            padding: 15px;
+            color: var(--accent-primary);
+            font-size: 0.8em;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-weight: 600;
+            border-bottom: 1px solid var(--glass-border);
+        }
+
+        .tech-table td {
+            background: rgba(255,255,255,0.03);
+            padding: 15px;
+            color: var(--text-muted);
+            border-top: 1px solid var(--glass-border);
+            border-bottom: 1px solid var(--glass-border);
+        }
+        
+        .tech-table tr td:first-child {
+            border-left: 1px solid var(--glass-border);
+            border-top-left-radius: 12px;
+            border-bottom-left-radius: 12px;
+            color: var(--text-main);
+            font-weight: 600;
+        }
+        
+        .tech-table tr td:last-child {
+            border-right: 1px solid var(--glass-border);
+            border-top-right-radius: 12px;
+            border-bottom-right-radius: 12px;
+        }
+
+        .tech-table tr:hover {
+            background: rgba(255, 42, 109, 0.05);
+        }
+
+        /* --- TAGS & BADGES --- */
+        .tech-badge {
+            display: inline-flex;
+            align-items: center;
+            padding: 6px 16px;
+            border-radius: 100px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            background: rgba(255, 42, 109, 0.1);
+            color: #ff8fab;
+            border: 1px solid rgba(255, 42, 109, 0.2);
+            margin-right: 8px;
+            margin-bottom: 8px;
+        }
+
+        /* --- HIGHLIGHTS --- */
+        .highlight {
+            background: linear-gradient(120deg, rgba(219, 39, 119, 0.3) 0%, rgba(219, 39, 119, 0) 100%);
+            padding: 0 5px;
+            border-radius: 4px;
+            color: white;
+        }
+
+        /* --- SPECIAL SLIDES --- */
+        .title-slide {
+            text-align: center;
+            justify-content: center;
+        }
+        
+        .title-slide h1 {
+            border: none;
+            margin-bottom: 0.5em;
+        }
+        
+        .title-slide .subtitle {
+            color: var(--text-muted);
+            font-size: clamp(1rem, 3vw, 1.5rem);
+            margin-bottom: 2em;
+        }
+        
+        .title-slide .author {
+            font-style: italic;
+            margin-top: 2em;
+            font-size: clamp(0.9rem, 2.5vw, 1.1rem);
+        }
+
+        /* --- ANIMATIONS --- */
+        .fade-in {
+            animation: fadeIn 1s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .slide-in-left {
+            animation: slideInLeft 0.8s ease-out;
+        }
+        
+        @keyframes slideInLeft {
+            from { opacity: 0; transform: translateX(-50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        
+        .slide-in-right {
+            animation: slideInRight 0.8s ease-out;
+        }
+        
+        @keyframes slideInRight {
+            from { opacity: 0; transform: translateX(50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        .floating-element {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+
+        /* --- RESPONSIVE OVERRIDES --- */
+        @media (max-width: 768px) {
+            .reveal .slides section {
+                padding: 10px;
+                min-height: auto;
+                justify-content: flex-start;
+            }
+            
+            .container-flex {
+                flex-direction: column;
+                gap: 1em;
+            }
+            
+            .col {
+                min-width: 100%;
+            }
+            
+            .tech-table {
+                display: block;
+                overflow-x: auto;
+            }
+            
+            .glass-card {
+                padding: 1.5rem;
+            }
+        }
+        
+        /* Reveal Progress Bar Customization */
+        .reveal .progress {
+            height: 4px;
+            background: rgba(255,255,255,0.1);
+        }
+        .reveal .progress span {
+            background: var(--gradient-text);
+        }
+
+        /* Table container for horizontal scroll on mobile */
+        .table-container {
+            overflow-x: auto;
+            margin: 1em 0;
+            border-radius: 8px;
+        }
+        
+        .table-container::-webkit-scrollbar {
+            height: 8px;
+        }
+        
+        .table-container::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 4px;
+        }
+        
+        .table-container::-webkit-scrollbar-thumb {
+            background: var(--accent-primary);
+            border-radius: 4px;
+        }
+
+        /* Concept box for important notes */
+        .concept-box {
+            background: rgba(255, 42, 109, 0.05);
+            border-left: 4px solid var(--accent-primary);
+            padding: 1.5em;
+            margin: 1.5em 0;
+            border-radius: 0 12px 12px 0;
+            font-size: clamp(0.9rem, 2.5vw, 1.1rem);
+        }
+        
+        .concept-box h4 {
+            color: var(--accent-primary);
+            margin-top: 0;
+            font-size: 1.2em;
+        }
     </style>
 </head>
 <body>
+
     <div class="reveal">
         <div class="slides">
-            <!-- Başlık Slaytı -->
-            <section>
-                <h1>Bilgi Merkezlerini Ontolojik ve Epistemik Açıdan Yeniden Düşünmek</h1>
-                <p>Belge-temelli düşünceden hesaplanabilir bilgi sistemlerine yeni ufuklar</p>
-                <div class="fragment fade-in">
-                    <p>Dijital çağda provenans, anlam ve etik sorumluluk katmanları yeniden keşfedilmesi gereken kavramlardır</p>
+            
+            <!-- BAŞLIK SLIDE -->
+            <section class="title-slide" data-background-gradient="radial-gradient(circle at center, #1a1d26 0%, #000000 100%)">
+                <div class="fade-in">
+                    <div style="display: flex; gap: 10px; justify-content: center; margin-bottom: 2rem;">
+                        <span class="tech-badge">AKADEMİK ÇALIŞMA</span>
+                        <span class="tech-badge">AI & ETİK</span>
+                    </div>
+                    
+                    <h1>AI Çağında<br>İrtibat Kütüphaneciliği</h1>
+                    <p class="subtitle">Sosyo-teknik Asimetri, Epistemik Otorite ve Deployer Sorumluluğu</p>
+                    
+                    <div class="floating-element" style="margin-top: 2rem;">
+                        <span class="tech-badge">AI</span>
+                        <span class="tech-badge">Epistemik Otorite</span>
+                        <span class="tech-badge">Sosyo-teknik Sistemler</span>
+                    </div>
+                    
+                    <div style="margin-top: 3rem; border-top: 1px solid var(--glass-border); padding-top: 1rem; display: flex; justify-content: space-between; align-items: center;">
+                        <span style="font-size: 1rem; color: var(--accent-primary);">Kavramsal-Eleştirel Bir Yeniden Çerçeveleme</span>
+                        <span style="font-size: 0.9rem; opacity: 0.5;">2025</span>
+                    </div>
                 </div>
-                <aside class="notes">
-                    Sunuma hoş geldiniz. Bu sunumda bilgi merkezlerinin epistemik katmanlarını ve bu katmanların AI çağındaki dönüşümünü inceleyeceğiz.
-                </aside>
             </section>
-            
-           <!-- Giriş Slaytı -->
-<section>
-    <h2>Sunumun Amacı</h2>
-    <p>Bilgi merkezlerinin tarihsel evrimini ve yapay zekâ çağındaki dönüşümünü anlamak</p>
-    <div class="fragment fade-in">
-        <p>Söylemdeki bağlamı anlamak için dört temel epistemik katman incelenmelidir:</p>
-        <ul>
-            <li>Ontolojik Katman</li>
-            <li>Epistemolojik Katman</li>
-            <li>Aksiyolojik Katman</li>
-            <li>Tekno-Etik Katman</li>
-        </ul>
-    </div>
-    <aside class="notes">
-        Bu sunumda bilgi merkezlerinin dört temel epistemik katmanını inceleyeceğiz ve bu katmanların AI çağında nasıl dönüştüğünü göreceğiz.
-    </aside>
-</section>
-            
-            <!-- Epistemik Katmanlar Tablosu -->
+
+            <!-- ÖZET -->
+            <section>
+                <h2 class="slide-in-left">Özet</h2>
+                <p class="fade-in">Bu makale, üretken yapay zekânın (GenAI) akademik kütüphanelerin epistemik ve kurumsal temellerini nasıl dönüştürdüğünü inceler.</p>
+                
+                <div class="container-flex">
+                    <div class="col fragment fade-up">
+                        <div class="glass-card">
+                            <h4>Sosyo-teknik Sistemler</h4>
+                            <p>AI iş akışları epistemik opaklığı ve rol parçalanmasını artırır</p>
+                        </div>
+                    </div>
+                    <div class="col fragment fade-up">
+                        <div class="glass-card">
+                            <h4>Hukuki Boyut</h4>
+                            <p>Kütüphaneciler için yeni hukuki ve etik sorumluluklar</p>
+                        </div>
+                    </div>
+                    <div class="col fragment fade-up">
+                        <div class="glass-card">
+                            <h4>Politik Ekonomi</h4>
+                            <p>AI beklentileri akademik emek ekosistemlerindeki yapısal kırılganlıkları yeniden üretir</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <p class="fade-in" style="margin-top: 1.5em;">İrtibat kütüphaneciliği, sadece teknik beceri geliştirme ile çözülemeyecek epistemik bir yeniden yapılanma sürecinden geçmektedir.</p>
+            </section>
+
+            <!-- GİRİŞ -->
+            <section>
+                <h2 class="slide-in-left">Giriş</h2>
+                <p class="fade-in">Yapay zeka teknolojileri, kütüphanecilik mesleği için yalnızca bir araç değil, mesleğin epistemik otoritesini sorgulayan ontolojik bir krizdir.</p>
+                
+                <div class="concept-box fade-in">
+                    <h4>Temel Sorunlar</h4>
+                    <ul>
+                        <li>Kütüphanecilerin kullanıcı ile bilgi arasındaki köprü vasfını yitirme riski</li>
+                        <li>Öğrencilerin %86'sının ödevlerinde YZ kullanması</li>
+                        <li>Teknik adaptasyon söyleminin ötesinde varoluşsal sorgulamalar</li>
+                    </ul>
+                </div>
+                
+                <p class="fade-in">Literatürdeki teknofilik iyimserlik, kamu kurumlarının hantal bürokratik yapıları ile YZ'nin eksponansiyel gelişim hızı arasındaki zamansal asenkronizasyonu göz ardı etmektedir.</p>
+            </section>
+
+            <!-- EPİSTEMİK OTORİTE VE YETKİNLİK KRİZİ -->
             <section>
                 <section>
-                    <h2>Bilgi Merkezlerinin Epistemik Katmanları</h2>
-                    <p>Dört temel katman ve AI çağındaki yansımaları</p>
-                    <div class="fragment fade-in">
-                        <p>Aşağıda bu kavramları kategori düzeyinde inceleyelim</p>
-                        <p style="font-size: 1.2rem;">↓</p>
+                    <h2 class="slide-in-left">Epistemik Otorite ve Yetkinlik Krizi</h2>
+                    <p class="fade-in">YZ algoritmalarının karar verme süreçlerindeki opaklık, mesleki icra açısından zorluklar yaratmaktadır:</p>
+                    
+                    <div class="table-container fade-in">
+                        <table class="tech-table">
+                            <thead>
+                                <tr>
+                                    <th>Zorluk Türü</th>
+                                    <th>Açıklama</th>
+                                    <th>Kritik Etki</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="fragment fade-left">
+                                    <td>Kara Kutu Sendromu</td>
+                                    <td>Algoritmaların iç işleyişinin anlaşılamaması</td>
+                                    <td>Denetim İmkansızlığı</td>
+                                </tr>
+                                <tr class="fragment fade-left">
+                                    <td>Hesaplanabilir Hesap Verebilirlik</td>
+                                    <td>Sonuçların kaynağının izlenememesi</td>
+                                    <td>Otorite Erozyonu</td>
+                                </tr>
+                                <tr class="fragment fade-left">
+                                    <td>Teknik Asimetri</td>
+                                    <td>Yetkinlik eksikliği</td>
+                                    <td>Pasif Operatörlük</td>
+                                </tr>
+                            </tbody>
+                        </table>
                     </div>
-                    <aside class="notes">
-                        Şimdi bilgi merkezlerinin dört temel epistemik katmanını gösteren tabloyu inceleyeceğiz.
-                    </aside>
                 </section>
                 
                 <section>
-                    <h3>Epistemik Katmanlar - Genel Bakış</h3>
-                    <table class="full-width-table compact-table">
+                    <h2 class="slide-in-left">Epistemik Otorite Kaybının Boyutları</h2>
+                    
+                    <div class="container-flex">
+                        <div class="col fragment fade-in">
+                            <div class="glass-card">
+                                <h4>Teknolojik Boyut</h4>
+                                <p>Kütüphanecilerin YZ sistemlerini denetleyememesi</p>
+                                <ul>
+                                    <li>Algoritmik önyargılar</li>
+                                    <li>Kara kutu problematiği</li>
+                                    <li>Açıklanamayan karar süreçleri</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="col fragment fade-in">
+                            <div class="glass-card">
+                                <h4>Mesleki Boyut</h4>
+                                <p>Uzmanlık alanının aşınması</p>
+                                <ul>
+                                    <li>Bilgi aracılığı rolünün zayıflaması</li>
+                                    <li>Teknikleşme baskısı</li>
+                                    <li>Otonomi kaybı</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="col fragment fade-in">
+                            <div class="glass-card">
+                                <h4>Kurumsal Boyut</h4>
+                                <p>Üniversitelerin YZ yatırımları</p>
+                                <ul>
+                                    <li>MIT: 1 milyar $</li>
+                                    <li>Stanford: İnsan Odaklı YZ Enstitüsü</li>
+                                    <li>Kütüphanelerin dönüşüm baskısı</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                
+                <section>
+                    <h2 class="slide-in-left">Epistemik Otorite ve Çözüm Önerileri</h2>
+                    
+                    <div class="table-container fade-in">
+                        <table class="tech-table">
+                            <thead>
+                                <tr>
+                                    <th>Problem Alanı</th>
+                                    <th>Mevcut Durum</th>
+                                    <th>Önerilen Çözüm</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="fragment fade-left">
+                                    <td>Algoritmik Opaklık</td>
+                                    <td>Kara kutu modeller, denetim zorluğu</td>
+                                    <td>Şeffaflık talepleri, açıklanabilir YZ</td>
+                                </tr>
+                                <tr class="fragment fade-left">
+                                    <td>Teknik Yetkinlik Eksikliği</td>
+                                    <td>Kütüphanecilerin YZ'yi tam anlamaması</td>
+                                    <td>Hedefli eğitim, işbirlikleri</td>
+                                </tr>
+                                <tr class="fragment fade-left">
+                                    <td>Hukuki Belirsizlik</td>
+                                    <td>Sorumluluk alanlarının net olmaması</td>
+                                    <td>AB YZ Yasası, "deployer" tanımı</td>
+                                </tr>
+                                <tr class="fragment fade-left">
+                                    <td>Kurumsal Uyumsuzluk</td>
+                                    <td>Bürokrasi hızı ile teknoloji hızı arasındaki fark</td>
+                                    <td>Stratejik senkronizasyon, katılımcı yönetim</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </section>
+
+            <!-- KÜRESEL İSTİHDAM VE ÖLÇEK -->
+            <section>
+                <h2 class="slide-in-left">Küresel İstihdam ve Ölçek</h2>
+                
+                <div class="table-container fade-in">
+                    <table class="tech-table">
                         <thead>
                             <tr>
-                                <th>Katman</th>
-                                <th>Disiplin İçi Köken</th>
-                                <th>Eksen</th>
-                                <th>Odak Kavram(lar)</th>
+                                <th>Kütüphane Türü</th>
+                                <th>Sayı</th>
+                                <th>Yüzde</th>
+                                <th>İstihdam Özellikleri</th>
                             </tr>
                         </thead>
                         <tbody>
-                            <tr class="layer-ontological">
-                                <td>Ontolojik Katman</td>
-                                <td>Arşivcilik</td>
-                                <td>Belge / Record</td>
-                                <td>Provenans, bütünlük, özgünlük, kimlik, delil değeri</td>
+                            <tr class="fragment fade-left">
+                                <td>Okul Kütüphaneleri</td>
+                                <td>2.3 Milyon</td>
+                                <td>%80</td>
+                                <td>Yaygın ancak uzmanlaşma sınırlı</td>
                             </tr>
-                            <tr class="layer-epistemological">
-                                <td>Epistemolojik Katman</td>
-                                <td>Bilgi Yönetimi</td>
-                                <td>Bilgi / Information</td>
-                                <td>Anlam, erişim, bağlam, sınıflandırma, temsil</td>
+                            <tr class="fragment fade-left">
+                                <td>Halk Kütüphaneleri</td>
+                                <td>409,284</td>
+                                <td>%14.5</td>
+                                <td>Toplumsal hizmet odaklı</td>
                             </tr>
-                            <tr class="layer-axiological">
-                                <td>Aksiyolojik Katman</td>
-                                <td>Bilgi Etiği</td>
-                                <td>Değer / Ethics</td>
-                                <td>Güvenilirlik, şeffaflık, adalet, bilgi adaleti</td>
+                            <tr class="fragment fade-left">
+                                <td>Akademik Kütüphaneler</td>
+                                <td>86,988</td>
+                                <td>%3.1</td>
+                                <td>İrtibat kütüphaneciliği odaklı</td>
                             </tr>
-                            <tr class="layer-techno-ethical">
-                                <td>Tekno-Etik Katman</td>
-                                <td>AI & Computational Governance</td>
-                                <td>Hesaplanabilirlik / Computation</td>
-                                <td>İzlenebilirlik, hesap verebilirlik, otomasyon, algoritmik öznellik</td>
+                            <tr class="fragment fade-left">
+                                <td>Diğer Kütüphaneler</td>
+                                <td>40,275</td>
+                                <td>%1.4</td>
+                                <td>Özel sektör, araştırma enstitüleri</td>
                             </tr>
                         </tbody>
                     </table>
-                    <aside class="notes">
-                        Bu tabloda dört temel epistemik katmanı ve her birinin odaklandığı kavramları görüyorsunuz.
-                    </aside>
-                </section>
+                </div>
                 
-                <section>
-                    <h3>Epistemik Katmanlar - İşlev ve Yansımalar</h3>
-                    <table class="full-width-table compact-table">
-                        <thead>
-                            <tr>
-                                <th>Katman</th>
-                                <th>İşlev / Felsefi Soru</th>
-                                <th>Güncel Yansıma (AI Çağı)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr class="layer-ontological">
-                                <td>Ontolojik Katman</td>
-                                <td>Ne korunuyor? Bilgi nesnesinin varlığı ve kimliği nasıl belirlenir?</td>
-                                <td>Dijital arşivlerde veri nesnesinin kimliği: Digital Provenance, Integrity Mapping</td>
-                            </tr>
-                            <tr class="layer-epistemological">
-                                <td>Epistemolojik Katman</td>
-                                <td>Ne anlama geliyor? Bilginin üretimi ve yorumlanması nasıl gerçekleşir?</td>
-                                <td>Bilgi sistemlerinde anlam üretimi: Metadata Semantics, Contextual AI, Knowledge Graphs</td>
-                            </tr>
-                            <tr class="layer-axiological">
-                                <td>Aksiyolojik Katman</td>
-                                <td>Kimin adına, neye hizmet ediyor? Bilgi, güç ve değer ilişkisi nasıl kurulur?</td>
-                                <td>Yapay zekâda etik kontrol: Algorithmic Fairness, Accountability Frameworks</td>
-                            </tr>
-                            <tr class="layer-techno-ethical">
-                                <td>Tekno-Etik Katman</td>
-                                <td>Bu süreçte algoritma nasıl bir özne haline geliyor?</td>
-                                <td>AI sistemlerinin epistemik rolü: Computational Accountability, AI Auditability, Machine Ethics</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                    <aside class="notes">
-                        Bu tabloda her katmanın işlevi ve AI çağındaki yansımalarını görüyorsunuz.
-                    </aside>
-                </section>
+                <div class="concept-box fade-in">
+                    <h4>Önemli Not</h4>
+                    <p>YZ teknolojileri ve irtibat kütüphaneciliği ilişkisinde asimetrik bir yapı bulunmaktadır. İrtibat kütüphaneciliğinin ağırlık noktası %3.1'lik akademik kütüphanecilik içinde yer alırken, küresel ölçekte bu durum mesleki dönüşümü daha karmaşık hale getirmektedir.</p>
+                </div>
             </section>
-            
-            <!-- Kavram Kümeleri -->
+
+            <!-- YÖNTEM VE EKSENLER -->
             <section>
-                <section>
-                    <h2>Disiplinlerarası Kavram Kümeleri</h2>
-                    <p>Bilgi merkezlerinin dönüşümünü anlamak için temel kavramlar</p>
-                    <div class="fragment fade-in">
-                        <p>Her kavram başka bir kavram kümesine doğru yolculuktur</p>
-                        <p style="font-size: 1.2rem;">↓</p>
-                    </div>
-                    <aside class="notes">
-                        Şimdi bilgi merkezlerinin dönüşümünü anlamak için temel olan disiplinlerarası kavram kümelerini inceleyeceğiz.
-                    </aside>
-                </section>
+                <h2 class="slide-in-left">Yöntem ve Eksenler</h2>
+                <p class="fade-in">Mumford'un sosyo-teknik sistem yaklaşımı üzerinden eleştirel yorumlayıcı analiz.</p>
                 
-                <section>
-                    <h3>Kavram Kümeleri</h3>
-                    <div class="text-left">
-                        <ul>
-                            <li class="fragment fade-in">
-                                <span class="concept-highlight">Arşivsel Ontoloji:</span> Provenans, bütünlük, delil değeri, kayıt
-                                <div class="fragment fade-in quote">
-                                    AI sistemlerinde dijital provenans, arşivsel ontolojinin hesaplanabilir biçimidir.
+                <div class="container-flex" style="margin-top: 2rem;">
+                    <div class="col fragment fade-in">
+                        <div class="glass-card">
+                            <h4>01. Teknolojik Eksen</h4>
+                            <p>Kütüphanelerde YZ entegrasyonu ve teknik hizmetlerin dönüşümü.</p>
+                            <div style="margin-top: 1rem;">
+                                <span class="tech-badge">Cox (2023)</span>
+                                <span class="tech-badge">Lo (2024)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col fragment fade-in">
+                        <div class="glass-card">
+                            <h4>02. Mesleki/Etik Eksen</h4>
+                            <p>İrtibat kütüphaneciliğinin insan odaklı doğası ve açıklanabilirlik sorunları.</p>
+                            <div style="margin-top: 1rem;">
+                                <span class="tech-badge">Friesen (2023)</span>
+                                <span class="tech-badge">Ridley (2022)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col fragment fade-in">
+                        <div class="glass-card">
+                            <h4>03. Politik-Ekonomik</h4>
+                            <p>Kamu istihdam politikaları, prekaryalaşma ve mesleki sınırların bulanıklaşması.</p>
+                            <div style="margin-top: 1rem;">
+                                <span class="tech-badge">Standing (2014)</span>
+                                <span class="tech-badge">Klein (2007)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- BULGULAR -->
+            <section>
+                <h2 class="slide-in-left">Bulgular</h2>
+                
+                <div class="container-flex">
+                    <div class="col">
+                         <ul style="list-style: none; padding: 0;">
+                            <li class="fragment fade-in" style="margin-bottom: 2rem;">
+                                <div class="glass-card" style="border-left: 4px solid var(--accent-primary);">
+                                    <h4>Sosyo-Teknik Dengesizlik</h4>
+                                    <p>İnsan odaklı rolden "veri teknisyeni" rolüne kayış. Teknik alt sistem lehine aşırı sapma.</p>
+                                </div>
+                            </li>
+                            <li class="fragment fade-in" style="margin-bottom: 2rem;">
+                                <div class="glass-card" style="border-left: 4px solid var(--accent-secondary);">
+                                    <h4>Epistemik Otorite Kaybı</h4>
+                                    <p>"Sorumluluk var, yetki yok" paradoksu. Algoritmik kararların açıklanamazlığı.</p>
                                 </div>
                             </li>
                             <li class="fragment fade-in">
-                                <span class="concept-highlight">Bilgi Epistemolojisi:</span> Anlam, bağlam, erişim, temsil
-                                <div class="fragment fade-in quote">
-                                    LLM'lerin anlam üretimi, bilgi epistemolojisini yeniden tanımlar; bağlam artık dinamik hale gelir.
-                                </div>
-                            </li>
-                            <li class="fragment fade-in">
-                                <span class="concept-highlight">Bilgi Aksiyolojisi:</span> Güven, etik, adalet, bilgi hakkı, şeffaflık
-                                <div class="fragment fade-in quote">
-                                    AI etik çerçeveleri, bilginin adalet dağılımını otomatikleştirirken yeni etik ikilemler üretir.
-                                </div>
-                            </li>
-                            <li class="fragment fade-in">
-                                <span class="concept-highlight">Hesaplanabilirlik:</span> İzlenebilirlik, algoritmik öznellik, sorumluluk
-                                <div class="fragment fade-in quote">
-                                    Bilgi merkezlerinde algoritmaların karar kayıtları, epistemik denetim için yeni bir arşiv türü oluşturur.
+                                <div class="glass-card" style="border-left: 4px solid #ff8fab;">
+                                    <h4>Kamuda Prekaryalaşma</h4>
+                                    <p>Aracısızlaştırma etkisi. Kamu güvencesine sahip kütüphanecilerin fiili güvencesizliği.</p>
                                 </div>
                             </li>
                         </ul>
                     </div>
-                    <aside class="notes">
-                        Bu kavram kümeleri, bilgi merkezlerinin dönüşümünü anlamak için temel oluşturuyor.
-                    </aside>
-                </section>
+                </div>
             </section>
-            
-            <!-- Tarihsel Seyir -->
+
+            <!-- TARTIŞMA VE SONUÇ -->
             <section>
                 <section>
-                    <h2>Belge-Bilgi Dönüşümünün Tarihsel Seyri</h2>
-                    <p>Bilgi merkezlerinin paradigma içi değişimleri</p>
-                    <div class="fragment fade-in">
-                        <p>Paradigma içi değişim ve kaymalarını tarihsel dönemler olarak inceleyiz</p>
-                        <p style="font-size: 1.2rem;">↓</p>
+                    <h2 class="slide-in-left">Tartışma ve Sonuç</h2>
+                    
+                    <div class="container-flex">
+                        <div class="col fragment fade-in">
+                            <div class="glass-card">
+                                <h4>Tekno-Çözümcülük Sınırları</h4>
+                                <p>Teknik adaptasyonun ötesinde epistemik ve varoluşsal sorunlar</p>
+                                <ul>
+                                    <li>Kara kutu algoritmalar</li>
+                                    <li>Yetkisiz sorumluluk alanları</li>
+                                    <li>Zamansal asenkronizasyon</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="col fragment fade-in">
+                            <div class="glass-card">
+                                <h4>Politik Ekonomi</h4>
+                                <p>YZ entegrasyonunun emek ve istihdam üzerindeki etkileri</p>
+                                <ul>
+                                    <li>Prekaryalaşma riski</li>
+                                    <li>Görünmez emek</li>
+                                    <li>Kamu-özel sektör gerilimi</li>
+                                </ul>
+                            </div>
+                        </div>
                     </div>
-                    <aside class="notes">
-                        Belge Yönetimi ve Bilgi Merkezleri zaman içerisinde içsel ile bütünsel değişimler yaşamıştır
-                    </aside>
                 </section>
                 
                 <section>
-                    <h3>Tarihsel Dönemler - Genel Bakış</h3>
-                    <table class="full-width-table compact-table">
-                        <thead>
-                            <tr>
-                                <th>Dönem</th>
-                                <th>Paradigma</th>
-                                <th>Disiplin Kökeni</th>
-                                <th>Temel Odak</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td class="timeline-period">I. Klasik Dönem (1890–1950)</td>
-                                <td>Belge (Record) Paradigması</td>
-                                <td>Arşivcilik</td>
-                                <td>Belgenin özgünlüğü, bütünlüğü, kökeni (provenans)</td>
-                            </tr>
-                            <tr>
-                                <td class="timeline-period">II. Dokümantasyon Dönemi (1950–1975)</td>
-                                <td>Bilginin Düzenlenmesi</td>
-                                <td>Dokümantasyon</td>
-                                <td>Bilginin sınıflandırılması, erişimi ve düzenlenmesi</td>
-                            </tr>
-                            <tr>
-                                <td class="timeline-period">III. Bilgi Bilimi Dönemi (1975–2000)</td>
-                                <td>Bilgi (Information) Paradigması</td>
-                                <td>Bilgi Bilimi</td>
-                                <td>Bilginin anlamı, kullanımı, erişim davranışı</td>
-                            </tr>
-                            <tr>
-                                <td class="timeline-period">IV. Dijital Dönem (2000–2020)</td>
-                                <td>Bilgi Sistemleri ve Dijital Ekosistem</td>
-                                <td>Bilgi Teknolojileri</td>
-                                <td>Dijital erişim, metadata, kullanıcı etkileşimi</td>
-                            </tr>
-                            <tr>
-                                <td class="timeline-period">V. Hesaplanabilir Bilgi Dönemi (2020–>)</td>
-                                <td>Computational Paradigm</td>
-                                <td>Bilgi Etiği, AI & Veri Yönetimi</td>
-                                <td>Bilginin kökeni, izlenebilirliği ve etik hesap verebilirliği</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                    <aside class="notes">
-                        Bu tabloda bilgi merkezlerinin tarihsel dönemlerini ve her dönemin temel odak noktasını görüyorsunuz.
-                    </aside>
+                    <h2 class="slide-in-left">Özel Sektör Alternatifi</h2>
+                    
+                    <div class="table-container fade-in">
+                        <table class="tech-table">
+                            <thead>
+                                <tr>
+                                    <th>Fırsatlar</th>
+                                    <th>Riskler</th>
+                                    <th>Stratejik Öneriler</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="fragment fade-left">
+                                    <td>Hukuk büroları ve Ar-Ge merkezlerinde istihdam</td>
+                                    <td>Bilginin ticarileşmesi ve metalaşması</td>
+                                    <td>Etik çerçevelerin korunması</td>
+                                </tr>
+                                <tr class="fragment fade-left">
+                                    <td>Mesleğin kamuya bağımlılığının azalması</td>
+                                    <td>Etik özerkliğin yitirilmesi riski</td>
+                                    <td>Kamu yararı ilkelerinin adaptasyonu</td>
+                                </tr>
+                                <tr class="fragment fade-left">
+                                    <td>Kütüphaneciliğin üniversite dışında da var olabilmesi</td>
+                                    <td>Kar maksimizasyonu odaklı ilişki</td>
+                                    <td>Değer odaklı pozisyonlanma</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <div class="concept-box fade-in">
+                        <h4>Epistemik Denetçi Pozisyonu</h4>
+                        <p>Meslek, mevcut teknik operatör rolünü sürdürmek yerine YZ'nin yarattığı güven açığını kapatacak epistemik denetçi pozisyonunu alarak, teknolojik iyimserliğin çöküşe geçtiği noktada değer kazanan stratejik bir konuma yerleşmelidir.</p>
+                    </div>
                 </section>
+            </section>
+
+            <!-- GELECEK ARAŞTIRMALAR -->
+            <section>
+                <h2 class="slide-in-left">Gelecek Araştırmalar</h2>
                 
-                <section>
-                    <h3>Tarihsel Dönemler - Detaylar</h3>
-                    <table class="full-width-table compact-table">
-                        <thead>
-                            <tr>
-                                <th>Dönem</th>
-                                <th>Kavramsal Yapı</th>
-                                <th>Temsil Edici Eserler</th>
-                                <th>Epistemik Dönüşüm</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td class="timeline-period">I. Klasik Dönem</td>
-                                <td>Record, Evidence, Authenticity</td>
-                                <td>Jenkinson (1937); Schellenberg (1956)</td>
-                                <td>Bilgi, kurumun delilsel hafızasıdır. Gerçeklik belgeyle korunur.</td>
-                            </tr>
-                            <tr>
-                                <td class="timeline-period">II. Dokümantasyon Dönemi</td>
-                                <td>Documentation, Indexing, Abstracting</td>
-                                <td>Otlet (1934); Briet (1951)</td>
-                                <td>Bilgi, belgeyi aşar; kavram ve içerik öne çıkar.</td>
-                            </tr>
-                            <tr>
-                                <td class="timeline-period">III. Bilgi Bilimi Dönemi</td>
-                                <td>Information, User Needs</td>
-                                <td>Choo (1998); Bawden & Robinson (2012)</td>
-                                <td>Bilgi, örgütlü anlam üretim süreci hâline gelir. Kullanıcı merkeze oturur.</td>
-                            </tr>
-                            <tr>
-                                <td class="timeline-period">IV. Dijital Dönem</td>
-                                <td>Metadata, Interoperability</td>
-                                <td>Borgman (2015); Yeo (2018)</td>
-                                <td>Bilgi sistemleşir; erişim, bağlam ve etkileşim öne çıkar.</td>
-                            </tr>
-                            <tr>
-                                <td class="timeline-period">V. Hesaplanabilir Bilgi Dönemi</td>
-                                <td>Computational Provenance, Accountability</td>
-                                <td>Floridi (2019); Gilliland (2014); Birhane (2023)</td>
-                                <td>Bilgi, hesaplanabilir ve denetlenebilir bir sistem çıktısına dönüşür; etik, epistemik merkez haline gelir.</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                    <aside class="notes">
-                        Bu tabloda tarihsel dönemlerin detaylarını ve epistemik dönüşümleri görüyorsunuz.
-                    </aside>
-                </section>
+                <div class="container-flex" style="margin-top: 2rem;">
+                    <div class="col fragment fade-in">
+                        <div class="glass-card">
+                            <span class="tech-badge">Saha Çalışması</span>
+                            <h4>Karşılaştırmalı Nitel Analizler</h4>
+                            <p>Farklı ülke ve üniversite bağlamlarında irtibat kütüphanecilerinin deneyimleri</p>
+                        </div>
+                    </div>
+                    <div class="col fragment fade-in">
+                        <div class="glass-card">
+                            <span class="tech-badge">Eğitim</span>
+                            <h4>LIS Müfredat Analizi</h4>
+                            <p>YZ, veri etiği ve hukuki uyum temalarının ele alınışı</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="container-flex" style="margin-top: 1.5rem;">
+                    <div class="col fragment fade-in">
+                        <div class="glass-card">
+                            <span class="tech-badge">Hukuk</span>
+                            <h4>Hukuki Vaka Çalışmaları</h4>
+                            <p>Kütüphanelerin YZ sistemlerini "deployer" statüsüyle yönetişi</p>
+                        </div>
+                    </div>
+                    <div class="col fragment fade-in">
+                        <div class="glass-card">
+                            <span class="tech-badge">Sektör</span>
+                            <h4>Özel Sektör Ekolojileri</h4>
+                            <p>Hukuk büroları, Ar-Ge merkezlerinde yeni konumlanmalar</p>
+                        </div>
+                    </div>
+                </div>
             </section>
 
-  <!-- Temel Sorunların Akademik Değerlendirmesi (1/2) -->
-<section>
-  <h2>Temel Sorunların Akademik Değerlendirmesi (1/2)</h2>
-  <p style="font-size:1.3rem;">Bilgi Merkezleri, Yapay Zekâ ve Etik Sorumluluk</p>
-  
-  <table class="academic-table">
-    <thead>
-      <tr>
-        <th>Soru</th>
-        <th>Odak Noktası</th>
-        <th>Yönelim / Akademik Değer</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>AI ile birlikte <strong>accountability</strong> ve <strong>provenance</strong> bir zorunluluk mudur?</td>
-        <td>Hesap verebilirliğin teknikten etik zorunluluğa dönüşümü</td>
-        <td><em>Ontolojik – Normatif</em><br>Arendt’in “görünürlük” ilkesiyle hesap verebilirliğin varlık koşulu</td>
-      </tr>
-      <tr>
-        <td>Yapay zekâ kararlarının etik ve hukuki sorumluluğu kimdedir?</td>
-        <td>Fail (actor) ve alan (arena) ayrımı</td>
-        <td><em>Etik – Hukuki</em><br>Bilgi merkezinin “etik fail” değil “etik alan” olarak konumlanması</td>
-      </tr>
-      <tr>
-        <td>Bilgi merkezlerinin sorumluluğu nerede başlar, nerede biter?</td>
-        <td>Sorumluluk sınırlarının kurumsal belirlenimi</td>
-        <td><em>Epistemik – Kurumsal</em><br>“Sözleşme yoluyla etik alan kurma” modeli</td>
-      </tr>
-    </tbody>
-  </table>
-</section>
-
-<!-- Temel Sorunların Akademik Değerlendirmesi (2/2) -->
-<section>
-  <h2>Temel Sorunların Akademik Değerlendirmesi (2/2)</h2>
-  <table class="academic-table">
-    <thead>
-      <tr>
-        <th>Soru</th>
-        <th>Odak Noktası</th>
-        <th>Yönelim / Akademik Değer</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>Teknoloji sağlayıcıların sorumluluğu nerede başlar, nerede biter?</td>
-        <td>Regülasyonel çerçeve ve etik yükümlülük</td>
-        <td><em>Politik – Yönetişimsel</em><br>EU AI Act, şeffaflık ve audit yükümlülükleri</td>
-      </tr>
-      <tr>
-        <td>Belgelerin semantik sessizliği önlenebilir mi?</td>
-        <td>Metadata’nın anlam taşıma kapasitesi</td>
-        <td><em>Ontolojik – Dil Felsefesi</em><br>“Semantic mitigation” ile sessizliğin azaltılması</td>
-      </tr>
-      <tr>
-        <td>Arendt–Latour–Haraway–Baudrillard hattı etik alan çerçevesi kurabilir mi?</td>
-        <td>Etik görünürlük ve simülakr ilişkisi</td>
-        <td><em>Felsefi – Teorik</em><br>Bilgi merkezinin etik eylemin topolojisi olarak tanımlanması</td>
-      </tr>
-    </tbody>
-  </table>
-</section>
-
-
-<!-- Çalışmanın Temel Arayışları -->
-<section>
-    <h2>Çalışmanın Temel Arayışları</h2>
-    <div class="fragment fade-in">
-        <ul>
-            <li><strong>AI çağında hesap verebilirlik</strong>: Ontolojik bir gereklilik mi, etik bir talep mi?</li>
-            <li><strong>Bilgi merkezleri</strong>: Etik fail mi, etik alan mı?</li>
-            <li><strong>Provenans</strong>: Sadece veri zinciri mi, yoksa anlam zinciri mi?</li>
-            <li><strong>Semantic silence</strong>: Dijital belgelerin sessizliği nasıl duyulur hale getirilebilir?</li>
-            <li><strong>Etik görünürlük</strong>: “Gösteri”yi “hesap verilebilir eylem”e dönüştürmek mümkün mü?</li>
-        </ul>
-    </div>
-    <div class="fragment fade-in quote">
-        <p>Bu çalışma, AI çağında bilgi merkezlerinin etik sorumluluk alanını yeniden tanımlamayı ve 
-        “etikmiş gibi görünen” sistemlerden “etik olarak denetlenebilir” sistemlere geçişi tartışmayı amaçlar.</p>
-    </div>
-    <aside class="notes">
-        Bu bölüm, çalışmanın nihai hedefini vurgular: etik sorumluluğu yeniden tanımlamak.
-    </aside>
-</section>
-
-            
-            <!-- Sonuç -->
-            <section>
-                <h2>Sonuç</h2>
-                <div class="quote">
-                    <p>Bilgi merkezleri artık sadece bilgi depolayan kurumlar değil, bilginin kökenini, anlamını ve etik sorumluluğunu yöneten hesaplanabilir epistemik sistemlerdir.</p>
+            <!-- TEŞEKKÜR -->
+            <section class="title-slide" data-background-gradient="radial-gradient(circle at center, #1a1d26 0%, #000000 100%)">
+                <div class="fade-in">
+                    <h1 style="font-size: 3rem; margin-bottom: 2rem;">Teşekkürler</h1>
+                    <p>Sorularınız ve Katkılarınız?</p>
+                    
+                    <div style="display: flex; justify-content: center; gap: 10px; margin-top: 3rem; flex-wrap: wrap;">
+                        <span class="tech-badge">AI Entegrasyonu</span>
+                        <span class="tech-badge">Epistemik Otorite</span>
+                        <span class="tech-badge">Sosyo-teknik Sistemler</span>
+                        <span class="tech-badge">Brüksel Etkisi</span>
+                    </div>
+                    
+                    <div style="margin-top: 4rem; opacity: 0.6; font-size: 0.9rem;">
+                        AI Çağında İrtibat Kütüphaneciliği: Sosyo-teknik Asimetri, Epistemik Otorite ve Deployer Sorumluluğu
+                    </div>
                 </div>
-                <div class="fragment fade-in">
-                    <p>AI çağında bilgi yönetimi:</p>
-                    <ul>
-                        <li class="fragment fade-in">Provenansın dijital izlenebilirliğini gerektirir</li>
-                        <li class="fragment fade-in">Anlam üretiminde yeni epistemik süreçler oluşturur</li>
-                        <li class="fragment fade-in">Algoritmik şeffaflık ve hesap verebilirlik talep eder</li>
-                        <li class="fragment fade-in">Hesaplanabilir etik çerçeveler geliştirmeyi zorunlu kılar</li>
-                    </ul>
-                </div>
-                <aside class="notes">
-                    Sonuç olarak, bilgi merkezleri artık sadece bilgi depolayan kurumlar değil, bilginin kökenini, anlamını ve etik sorumluluğunu yöneten hesaplanabilir epistemik sistemlerdir.
-                </aside>
             </section>
-            
-            <!-- Teşekkür -->
-            <section>
-                <h2>Teşekkürler</h2>
-                <p>Bilgi merkezlerinin epistemik katmanları ve AI çağındaki dönüşümü</p>
-                <div class="fragment fade-in">
-                    <p>Sorularınız?</p>
-                </div>
-                <div class="slide-footer">
-                    <p>Bilgi Çağı Araştırmaları</p>
-                </div>
-                <aside class="notes">
-                    Sunumumuz burada sona erdi. Sorularınız varsa şimdi sorabilirsiniz.
-                </aside>
-            </section>
+
         </div>
     </div>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/plugin/notes/notes.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/plugin/highlight/highlight.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.js"></script>
     <script>
         Reveal.initialize({
             hash: true,
-            plugins: [RevealNotes, RevealHighlight],
-            transition: 'convex',
-            slideNumber: true,
-            pdfSeparateFragments: false,
-            showSlideNumber: 'all'
+            respondToHashChanges: true,
+            history: true,
+            controls: true,
+            progress: true,
+            center: false,
+            touch: true,
+            transition: 'fade',
+            backgroundTransition: 'cross',
+            
+            // Responsive settings
+            width: '100%',
+            height: '100%',
+            margin: 0.02,
+            minScale: 0.2,
+            maxScale: 2.0,
+            
+            // Mobile Optimization
+            display: 'flex',
+            
+            dependencies: []
         });
     </script>
 </body>
